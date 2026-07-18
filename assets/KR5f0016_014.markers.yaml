@@ -645,6 +645,7 @@ markers:
   - {type: 'kr:non-cjk', offset: 1588, content: 〇, id: KR5f0016_krp_014-bkkkrnonc8}
   - {type: substitution, offset: 1595, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 1600, content: (, id: KR5f0016_krp_014-bkkpn1}
+  - {type: voice, offset: 1600, length: 8, name: note, id: n1}
   - {type: punctuation, offset: 1604, content: /, id: KR5f0016_krp_014-bkkpn2}
   - {type: punctuation, offset: 1608, content: ), id: KR5f0016_krp_014-bkkpn3}
   - {type: 'kr:newline', offset: 1608, content: '
@@ -3441,6 +3442,7 @@ markers:
   - {type: line-break, offset: 9101, content: '', id: KR5f0016_HFL_014-031a04}
   - {type: indent, offset: 9101, content: 　, id: KR5f0016_krp_014-bkkind573}
   - {type: punctuation, offset: 9116, content: (, id: KR5f0016_krp_014-bkkpn4}
+  - {type: voice, offset: 9116, length: 8, name: note, id: n2}
   - {type: punctuation, offset: 9117, content: /, id: KR5f0016_krp_014-bkkpn5}
   - {type: punctuation, offset: 9118, content: ), id: KR5f0016_krp_014-bkkpn6}
   - {type: 'kr:newline', offset: 9118, content: '
@@ -3462,6 +3464,7 @@ markers:
   - {type: line-break, offset: 9140, content: '', id: KR5f0016_HFL_014-031a07}
   - {type: indent, offset: 9140, content: 　, id: KR5f0016_krp_014-bkkind576}
   - {type: punctuation, offset: 9154, content: (, id: KR5f0016_krp_014-bkkpn10}
+  - {type: voice, offset: 9154, length: 8, name: note, id: n3}
   - {type: punctuation, offset: 9156, content: /, id: KR5f0016_krp_014-bkkpn11}
   - {type: punctuation, offset: 9158, content: ), id: KR5f0016_krp_014-bkkpn12}
   - {type: 'kr:newline', offset: 9158, content: '
@@ -3636,4 +3639,4 @@ markers:
 
       ', id: KR5f0016_krp_014-bkkkrnewl703}
   back: []
-hash: sha256:a392b1ab81da22fc8ad7678d97a480a73c9b56da09efc54916bf0af7420d2cdc
+hash: sha256:22f126f50ffaeb8d575249c3e873e09cf9d6cdec4b1c2d10c27a2df4dc64cc23
